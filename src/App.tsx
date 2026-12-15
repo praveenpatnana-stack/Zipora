@@ -1,6 +1,6 @@
 import {useRef, useState} from 'react';
 import type {FormEvent} from 'react';
-import {AlertCircle, Check, Copy} from 'lucide-react';
+import {AlertCircle, Check, Copy, ExternalLink} from 'lucide-react';
 
 interface ShortenResponse {
   slug?: string;
@@ -222,37 +222,48 @@ export default function App() {
               </div>
             )}
 
-            {shortUrl && (
-              <div className="mt-5 pt-5 border-t border-slate-100">
-                <div className="flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-slate-50/70 px-3.5 py-2.5">
-                  <a
-                    href={shortUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-mono text-sm sm:text-base text-slate-900 hover:text-blue-600 truncate transition-colors duration-150"
-                  >
-                    {shortUrl}
-                  </a>
-                  <button
-                    type="button"
-                    onClick={handleCopy}
-                    className="inline-flex items-center gap-1.5 min-h-[40px] px-3.5 py-2 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-sm font-medium text-slate-700 transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600"
-                  >
-                    {copied ? (
-                      <>
-                        <Check className="w-4 h-4 text-emerald-600" aria-hidden="true" />
-                        <span className="text-emerald-700">Copied!</span>
-                      </>
-                    ) : (
-                      <>
-                        <Copy className="w-4 h-4 text-slate-500" aria-hidden="true" />
-                        <span>Copy</span>
-                      </>
-                    )}
-                  </button>
-                </div>
-              </div>
-            )}
+           {shortUrl && (
+           <div className="mt-5 pt-5 border-t border-slate-100">
+             <div className="flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-slate-50/70 px-3.5 py-2.5">
+               <a
+                 href={shortUrl}
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 className="min-w-0 flex-1 font-mono text-sm sm:text-base text-slate-900 hover:text-blue-600 truncate transition-colors duration-150"
+               >
+                 {shortUrl}
+               </a>
+               <div className="flex items-center gap-2 shrink-0">
+                 <button
+                   type="button"
+                   onClick={handleCopy}
+                   className="inline-flex items-center gap-1.5 min-h-[40px] px-3.5 py-2 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-sm font-medium text-slate-700 transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600"
+                 >
+                   {copied ? (
+                     <>
+                       <Check className="w-4 h-4 text-emerald-600" aria-hidden="true" />
+                       <span className="text-emerald-700">Copied!</span>
+                     </>
+                   ) : (
+                     <>
+                       <Copy className="w-4 h-4 text-slate-500" aria-hidden="true" />
+                       <span>Copy</span>
+                     </>
+                   )}
+                 </button>
+                 <a
+                   href={shortUrl}
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   className="inline-flex items-center gap-1.5 min-h-[40px] px-3.5 py-2 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-sm font-medium text-slate-700 transition-colors duration-150 whitespace-nowrap shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600"
+                 >
+                   <ExternalLink className="w-4 h-4 text-slate-500" aria-hidden="true" />
+                   <span>Open</span>
+                 </a>
+               </div>
+             </div>
+           </div>
+         )}
           </div>
         </div>
       </main>
