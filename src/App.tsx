@@ -158,11 +158,11 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900">
-      <header className="w-full px-6 py-6 sm:px-10">
-        <div className="max-w-5xl mx-auto flex items-center justify-center sm:justify-start">
+     <header className="w-full px-6 py-8 sm:px-10">
+        <div className="max-w-5xl mx-auto flex items-center justify-center">
           <a
             href="/"
-            className="text-xl font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 rounded-md"
+            className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 rounded-md"
           >
             Zipora
           </a>
