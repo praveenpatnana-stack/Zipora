@@ -10,8 +10,7 @@ Features :-
 
 * Persistent Storage & Redirects: Stores link mappings in a SQLite database (data/zipora.db) and redirects visitors using HTTP 302 responses.
 
-* One-Click Copy: Copies the generated short URL to the clipboard with "Copied!" feedback.
-
+* One-Click Copy & Open: Copies the generated short URL to the clipboard with `"Copied!"` feedback, or opens the shortened link directly in a new tab using the **Open** button beside it.
 * URL Validation: Blocks empty values, spaces, invalid domains, and unsafe URL schemes on both the frontend and backend.
 
 Tech Stack :-
